@@ -79,7 +79,7 @@
 
 * Request: `code`: Long 
 
-* Response: `int sunny_count, int psunny_count, int pcloud_count, int cloud_count`
+* Response: 
     * `sunny_count`: int
     * `psunny_count`: int
     * `pcloudy_count`: int
