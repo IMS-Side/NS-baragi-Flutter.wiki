@@ -11,9 +11,11 @@
 
 * Method: `GET`
 
-* Request: `sigungu`: String
+* Request: 
+    * `sigungu`: String
 
-* Response: `code`: Long
+* Response: 
+    * `code`: Long
 
 
 ### 2. 현재 공감 비율 정보 가져오기 by 행정동코드
@@ -24,9 +26,11 @@
 
 * Method: `GET`
 
-* Request: `code`: Long 
+* Request: 
+    * `code`: Long 
 
-* Response: `percent`: int 
+* Response: 
+    * `percent`: int 
 
 
 ### 3. 공감하시나요 입력
@@ -62,7 +66,8 @@
 
 * Method: `GET`
 
-* Request: `code`: Long 
+* Request: 
+    * `code`: Long 
 
 * Response: 
     * `name`: String
@@ -77,7 +82,8 @@
 
 * Method: `GET`
 
-* Request: `code`: Long 
+* Request: 
+    * `code`: Long 
 
 * Response: 
     * `sunny_count`: int
@@ -92,7 +98,7 @@
 
 * Method: `고민중`
 
-* Request: `Long code, String name, 고민중`
+* Request:
     * `code`: Long
     * `name`: String
     * // 추가예정
@@ -106,7 +112,8 @@
 
 * Method: `GET`
 
-* Request: `code`: Long 
+* Request: 
+    * `code`: Long 
 
 * Response:
     * `name`: String
