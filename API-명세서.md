@@ -1,0 +1,96 @@
+# API 명세서
+
+(임시) 아직 작성 중.. 입니다...
+
+
+### 1. 행정동코드 가져오기 by 시군구명 (완)
+
+* 요약: 시군구(안산시, 종로구 등)를 입력하면 행정동 코드를 뱉어냄 ex) 111000000
+
+* Endpoint: `/address/getcode/{sigungu}`
+
+* Method: `GET`
+
+* Request: `String sigungu`
+
+* Response: `Long code`
+
+
+### 2. 현재 공감 비율 정보 가져오기 by 행정동코드 (대기)
+
+* 요약: 행정동코드를 입력하면 해당 구역의 공감비율을 퍼센트로 변환해서 가져옴
+
+* Endpoint: `/likes/getlikes/{code}`
+
+* Method: `GET`
+
+* Request: `Long code`
+
+* Response: `int percent`
+
+
+### 3. 공감하시나요 입력
+
+* 요약: 현재 날씨에 공감하는지 입력
+
+* Method: `GET`
+
+* Request: `Long code, int like(1 or 0) // 1이면 동의, 0이면 비동의`
+
+* Response: `None`
+
+
+### 4. 날씨 설문조사
+
+* 요약: 현재 체감하는 날씨 서버로 전송
+
+* Method: `GET`
+
+* Request: `Long code, String name, 고민중`
+
+* Response: `None`
+
+
+### 5. 날씨 비율 조회_1
+
+* 요약: 현재 사람들이 체감하는 날씨를 퍼센트로 변환해서 가져옴(하늘상태 제외)
+
+* Method: `GET`
+
+* Request: `Long code`
+
+* Response: `List[String name, int hot_count, int normal_count, int cold_count]`
+
+
+### 6. 날씨 비율 조회_2
+
+* 요약: 체감 하늘상태 가져옴
+
+* Method: `GET`
+
+* Request: `Long code`
+
+* Response: `int sunny_count, int psunny_count, int pcloud_count, int cloud_count`
+
+
+### 7. 옷 설문조사
+
+* 요약: 사용자가 입는 옷 서버로 전송
+
+* Method: `고민중`
+
+* Request: `Long code, String name, 고민중`
+
+* Response: `None`
+
+
+### 8. 옷 비율 조회
+
+* 요약: 카테고리(외투, 상의, 하의) 별로 투표율 top2 항목 + 비율 제공
+
+* Method: `GET`
+
+* Request: `Long code`
+
+* Response: `List[String name, String category, int cold_percent, int normal_percent, int hot_percent]`
+
