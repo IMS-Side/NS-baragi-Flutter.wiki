@@ -18,7 +18,7 @@
     * `code`: Long
 
 * Success Example:
-    * `localhost:8080/address/getcode/시흥시`:
+    * `/address/getcode/시흥시`:
 
      ![image](https://github.com/user-attachments/assets/8b5eab83-9de1-448d-afac-bacd340a40ea)
 
