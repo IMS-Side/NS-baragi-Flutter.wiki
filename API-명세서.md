@@ -11,9 +11,9 @@
 
 * Method: `GET`
 
-* Request: `String sigungu`
+* Request: `sigungu`: String
 
-* Response: `Long code`
+* Response: `code`: Long
 
 
 ### 2. 현재 공감 비율 정보 가져오기 by 행정동코드
@@ -24,9 +24,9 @@
 
 * Method: `GET`
 
-* Request: `Long code`
+* Request: `code`: Long 
 
-* Response: `int percent`
+* Response: `percent`: int 
 
 
 ### 3. 공감하시나요 입력
@@ -35,7 +35,9 @@
 
 * Method: `GET`
 
-* Request: `Long code, int like(1 or 0) // 1이면 동의, 0이면 비동의`
+* Request: 
+    * `code`: Long 
+    * `like`: int  // 1이면 동의, 0이면 비동의`
 
 * Response: `None`
 
@@ -46,7 +48,10 @@
 
 * Method: `GET`
 
-* Request: `Long code, String name, 고민중`
+* Request: 
+    * `code`: Long 
+    * `name`: String
+    * // 추가 예정
 
 * Response: `None`
 
@@ -57,9 +62,13 @@
 
 * Method: `GET`
 
-* Request: `Long code`
+* Request: `code`: Long 
 
-* Response: `List[String name, int hot_count, int normal_count, int cold_count]`
+* Response: 
+    * `name`: String
+    * `hot_count`: int
+    * `normal_count`: int
+    * `cold_count`: int
 
 
 ### 6. 날씨 비율 조회_2
@@ -68,9 +77,13 @@
 
 * Method: `GET`
 
-* Request: `Long code`
+* Request: `code`: Long 
 
 * Response: `int sunny_count, int psunny_count, int pcloud_count, int cloud_count`
+    * `sunny_count`: int
+    * `psunny_count`: int
+    * `pcloudy_count`: int
+    * `cloudy_count`: int
 
 
 ### 7. 옷 설문조사
@@ -80,6 +93,9 @@
 * Method: `고민중`
 
 * Request: `Long code, String name, 고민중`
+    * `code`: Long
+    * `name`: String
+    * // 추가예정
 
 * Response: `None`
 
@@ -90,7 +106,13 @@
 
 * Method: `GET`
 
-* Request: `Long code`
+* Request: `code`: Long 
 
-* Response: `List[String name, String category, int cold_percent, int normal_percent, int hot_percent]`
+* Response:
+    * `name`: String
+    * `category`: String
+    * `cold_percent`: int
+    * `normal_percent`: int
+    * `hot_percent`: int
+
 
