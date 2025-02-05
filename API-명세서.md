@@ -7,7 +7,7 @@
 
 * 요약: 시군구(안산시, 종로구 등)를 입력하면 매칭되는 행정동 코드를 가져옵니다. ex) 111000000
 
-* Endpoint: `/address/getcode/{sigungu}`
+* Endpoint: `/address/hcode/{sigungu}`
 
 * Method: `GET`
 
