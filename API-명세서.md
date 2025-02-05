@@ -37,6 +37,12 @@
 * Response: 
     * `percent`: int 
 
+* Success Example:
+    * `likes/ratio/4139000000` // 현재 시흥시에서 동의 45개, 비동의 5개를 받은 경우(90%)
+
+    
+    ![image](https://github.com/user-attachments/assets/fa1c4954-edd7-4afc-bf5c-6725c268e45b)
+
 
 ### 3. 날씨 동의/비동의 입력
 
