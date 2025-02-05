@@ -27,7 +27,7 @@
 
 * 요약: 행정동코드를 입력하면 해당 구역의 공감비율을 퍼센트로 변환해서 가져옵니다.
 
-* Endpoint: `/likes/getlikes/{code}`
+* Endpoint: `/likes/ratio/{code}`
 
 * Method: `GET`
 
