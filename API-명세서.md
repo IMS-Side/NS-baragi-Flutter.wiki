@@ -17,6 +17,11 @@
 * Response: 
     * `code`: Long
 
+* Success Example:
+    * `localhost:8080/address/getcode/시흥시`:
+
+     ![image](https://github.com/user-attachments/assets/8b5eab83-9de1-448d-afac-bacd340a40ea)
+
 
 ### 2. 현재 날씨 동의 비율 정보 가져오기 by 행정동코드
 
