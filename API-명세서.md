@@ -12,7 +12,7 @@
 * Method: `GET`
 
 * Request: 
-    * `sigungu`: String
+    * `None` // Replaced to URL Param 
 
 * Response: 
     * `code`: Long
@@ -32,7 +32,8 @@
 * Method: `GET`
 
 * Request: 
-    * `code`: Long 
+
+    * `None` // Replaced to URL Param 
 
 * Response: 
     * `percent`: int 
