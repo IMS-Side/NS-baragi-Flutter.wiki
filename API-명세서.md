@@ -49,11 +49,13 @@
 
 * 요약: 현재 날씨에 동의하는지를 서버로 전송합니다.
 
+* Endpoint: /likes/add?code=&likes=
+
 * Method: `GET`
 
-* Request: 
+* Request parameters: 
     * `code`: Long 
-    * `like`: int  // 1이면 동의, 0이면 비동의`
+    * `like`: int  // 1이면 동의, 0이면 비동의, 나머지 값은 변화 없음`
 
 * Response: `None`
 
@@ -64,7 +66,7 @@
 
 * Method: `GET`
 
-* Request: 
+* Request parameters: 
     * `code`: Long 
     * `name`: String
     * // 추가 예정
@@ -110,7 +112,7 @@
 
 * Method: `고민중`
 
-* Request:
+* Request parameters:
     * `code`: Long
     * `name`: String
     * // 추가예정
