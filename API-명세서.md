@@ -4,6 +4,8 @@
 
 Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
+## 주소
+
 ### 1. 행정동코드 가져오기 by 시군구명
 
 * 요약: 시군구(안산시, 종로구 등)를 입력하면 매칭되는 행정동 코드를 가져옵니다. ex) 111000000
@@ -23,6 +25,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
      ![image](https://github.com/user-attachments/assets/8b5eab83-9de1-448d-afac-bacd340a40ea)
 
+## 날씨 동의/비동의
 
 ### 2. 현재 날씨 동의 비율 정보 가져오기 by 행정동코드
 
@@ -60,17 +63,22 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * Response: `None`
 
+## 체감 날씨
 
 ### 4. 날씨 설문조사
 
 * 요약: 현재 체감하는 날씨 정보를 서버로 전송합니다.
 
+    * 요청 인자의 `value` 값은 5자리 숫자로, , 각 자리의 숫자는 차례대로(비, 습도, 햇살, 바람, 하늘상태)를 의미합니다. 예를 들어, `12134` 의 경우: `{비:안옴, 습도:보통, 햇살:안뜨, 바람:많이 붐, 하늘상태:흐림}` 와 같습니다.
+    * 참고 이미지: 
+     <img src="https://github.com/user-attachments/assets/9217dbb2-c35e-42af-811d-48fcf55a8933" width="360" height="auto" />
+
+
 * Method: `GET`
 
 * Request parameters: 
     * `code`: Long 
-    * `name`: String
-    * // 추가 예정
+    * `value`: int // 5자리 숫자
 
 * Response: `None`
 
@@ -106,6 +114,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `pcloudy_count`: int
     * `cloudy_count`: int
 
+## 체감 옷
 
 ### 7. 옷 설문조사
 
