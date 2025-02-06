@@ -49,7 +49,7 @@
 
 * 요약: 현재 날씨에 동의하는지를 서버로 전송합니다.
 
-* Endpoint: /likes/add?code=&likes=
+* Endpoint: `/likes/add?code=&likes=`
 
 * Method: `GET`
 
