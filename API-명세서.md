@@ -75,7 +75,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * 참고 이미지: 
      <img src="https://github.com/user-attachments/assets/9217dbb2-c35e-42af-811d-48fcf55a8933" width="360" height="auto" />
 
-* Endpoint: /weather/append?code=&value=
+* Endpoint: `/weather/append?code=&value=`
 
 * Method: `GET`
 
