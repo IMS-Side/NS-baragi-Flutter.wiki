@@ -88,38 +88,35 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 ### 5. 체감날씨 비율 조회_1
 
-* 요약: 현재 사람들이 체감하는 날씨를 퍼센트로 변환해서 가져옵니다.(하늘상태 제외)
+* 요약: 특정 지역의 사람들이 현재 체감하는 날씨정보를 가져옵니다.
+
+    * value1은 설문조사 창의 가장 왼쪽을, value3은 가장 오른쪽을 의미합니다. 예를 들어 비의 경우, value1이 "없음"을, value3이 "많음"을 의미합니다.
+    * 단, 하늘 상태의 경우 유일하게 value4를 활용하며, 이때 value4는 "흐림"을 의미합니다.
+    * 모든 value(n) 변수는 투표 수를 의미합니다. 맨 아래 Success Example의 경우, 시흥시(413900000)에서는 34명이 "맑음"을, 18명이 "구름조금", ... 이런 식입니다.
+
+* Endpoint: `weather/count/{code}`
 
 * Method: `GET`
 
 * Request: 
     * `code`: Long 
 
-* Response: 
+* Response:
+    * `code`: Long 
     * `name`: String
-    * `hot_count`: int
-    * `normal_count`: int
-    * `cold_count`: int
+    * `value1`: int
+    * `value2`: int
+    * `value3`: int
+    * `value4`: int 
 
 
-### 6. 날씨 비율 조회_2
-
-* 요약: 체감 하늘상태를 가져옵니다.
-
-* Method: `GET`
-
-* Request: 
-    * `code`: Long 
-
-* Response: 
-    * `sunny_count`: int
-    * `psunny_count`: int
-    * `pcloudy_count`: int
-    * `cloudy_count`: int
+* Success Example
+    * `weather/count/4139000000` 입력 시:
+    <img src="https://github.com/user-attachments/assets/8f2e594a-6768-4cd6-bd0d-b4a661bbcfce" height=500 width="auto"/>
 
 ## 체감 옷
 
-### 7. 옷 설문조사
+### 6. 옷 설문조사
 
 * 요약: 사용자가 입은 옷 정보들을 서버로 전송합니다.
 
@@ -133,7 +130,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 * Response: `None`
 
 
-### 8. 옷 비율 조회
+### 7. 옷 비율 조회
 
 * 요약: 카테고리(외투, 상의, 하의) 별로 투표율 top2 항목 + 비율을 제공합니다.
 
