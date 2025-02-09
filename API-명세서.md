@@ -29,7 +29,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 ## 날씨 동의/비동의
 
-### 2. 현재 날씨 동의 비율 정보 가져오기 by 행정동코드
+### 2. 현재 날씨 공감 정보 가져오기 by 행정동코드
 
 * 요약: 행정동코드를 입력하면 해당 구역의 공감개수를 가져옵니다.
 
@@ -47,15 +47,15 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `dislikes`: int
 
 * Success Example:
-    * `likes/result/4139000000` // 현재 시흥시에서 동의 52개, 비동의 7개를 받은 경우(90%)
+    * `likes/result/4139000000` // 현재 시흥시에서 공감 52개, 비공감 7개를 받은 경우(90%)
 
     
     ![image](https://github.com/user-attachments/assets/63f8d9b9-e94c-48da-a026-0b8ca6ed70d9)
 
 
-### 3. 날씨 동의/비동의 입력
+### 3. 날씨 공감/비공감 입력
 
-* 요약: 현재 날씨에 동의하는지를 서버로 전송합니다.
+* 요약: 현재 날씨에 공감하는지를 서버로 전송합니다.
 
 * Endpoint: `/likes/add?code=&likes=`
 
@@ -63,7 +63,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * Request parameters: 
     * `code`: Long 
-    * `like`: int  // 1이면 동의, 0이면 비동의, 나머지 값은 변화 없음`
+    * `like`: int  // 1이면 공감, 0이면 비공감, 나머지 값은 변화 없음`
 
 * Response: `None`
 
