@@ -31,9 +31,9 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 ### 2. 현재 날씨 동의 비율 정보 가져오기 by 행정동코드
 
-* 요약: 행정동코드를 입력하면 해당 구역의 공감비율을 퍼센트로 변환해서 가져옵니다.
+* 요약: 행정동코드를 입력하면 해당 구역의 공감개수를 가져옵니다.
 
-* Endpoint: `/likes/ratio/{code}`
+* Endpoint: `/likes/result/{code}`
 
 * Method: `GET`
 
@@ -42,13 +42,15 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `None` // Replaced to URL Param 
 
 * Response: 
-    * `percent`: int 
+    * `code`: Long
+    * `likes`: int
+    * `dislikes`: int
 
 * Success Example:
-    * `likes/ratio/4139000000` // 현재 시흥시에서 동의 45개, 비동의 5개를 받은 경우(90%)
+    * `likes/result/4139000000` // 현재 시흥시에서 동의 52개, 비동의 7개를 받은 경우(90%)
 
     
-    ![image](https://github.com/user-attachments/assets/fa1c4954-edd7-4afc-bf5c-6725c268e45b)
+    ![image](https://github.com/user-attachments/assets/63f8d9b9-e94c-48da-a026-0b8ca6ed70d9)
 
 
 ### 3. 날씨 동의/비동의 입력
@@ -75,7 +77,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * 참고 이미지: 
      <img src="https://github.com/user-attachments/assets/9217dbb2-c35e-42af-811d-48fcf55a8933" width="360" height="auto" />
 
-* Endpoint: `/weather/append?code=&value=`
+* Endpoint: `/weather/add?code=&value=`
 
 * Method: `GET`
 
