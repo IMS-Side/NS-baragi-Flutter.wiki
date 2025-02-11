@@ -128,7 +128,8 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * Request parameters:
     * `value`:
-        * `id`: Long // 옷 고유번호(figma 참조)
+        * `code`: Long
+        * `id`: int // 옷 고유번호(figma 참조)
         * `value`: int // [0, 1, 2]
 
 * Response: `None`
