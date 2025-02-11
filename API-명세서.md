@@ -124,12 +124,12 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * 요약: 사용자가 입은 옷 정보들을 서버로 전송합니다.
 
-* Method: `고민중`
+* Method: `POST`
 
 * Request parameters:
-    * `code`: Long
-    * `name`: String
-    * // 추가예정
+    * `value`:
+        * `id`: Long // 옷 고유번호(figma 참조)
+        * `value`: int // [0, 1, 2]
 
 * Response: `None`
 
