@@ -75,17 +75,21 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * 요약: 현재 체감하는 날씨 정보를 서버로 전송합니다.
 
-    * 요청 인자의 `value` 값은 5자리 숫자로, , 각 자리의 숫자는 차례대로(비, 습도, 햇살, 바람, 하늘상태)를 의미합니다. 예를 들어, `12134` 의 경우: `{비:안옴, 습도:보통, 햇살:안뜨, 바람:많이 붐, 하늘상태:흐림}` 와 같습니다.
+    * 각 날씨 항목에는 고유코드를 부여하였습니다. {비:0, 습도:1, 햇살:2, 바람:3, 하늘상태:4}
+    * 또한 응답에 해당하는 부분은 왼쪽부터 0으로 시작하는 값으로 설정하였습니다.
+     
     * 참고 이미지: 
      <img src="https://github.com/user-attachments/assets/9217dbb2-c35e-42af-811d-48fcf55a8933" width="360" height="auto" />
 
-* Endpoint: `/weather/add?code=&value=`
+* Endpoint: `/weather/add`
 
-* Method: `GET`
+* Method: `POST`
 
-* Request parameters: 
-    * `code`: Long 
-    * `value`: int // 5자리 숫자
+* RequestBody: 
+    * `body`: 
+        * `code`: Long 
+        * `id`: int // 0(비), 1(습도), 2(햇살), 3(바람), 4(하늘상태)
+        * `value`: int // 0, 1, 2, 3(하늘상태-흐림 전용)
 
 * Response: `None`
 
@@ -111,7 +115,9 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `value1`: int
     * `value2`: int
     * `value3`: int
-    * `value4`: int 
+    * `value4`: int
+    * `total`: int // 총합, 추가예정
+
 
 
 * Success Example
@@ -147,8 +153,9 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 * Response:
     * `name`: String
     * `category`: String
-    * `cold_percent`: int
-    * `normal_percent`: int
-    * `hot_percent`: int
+    * `cold_count`: int
+    * `normal_count`: int
+    * `hot_count`: int
+    * `total`: int // 총합, 추가예정
 
 
