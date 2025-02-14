@@ -85,7 +85,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * Method: `POST`
 
-* RequestBody: 
+* Request Body: 
     * `body`: 
         * `code`: Long 
         * `id`: int // 0(비), 1(습도), 2(햇살), 3(바람), 4(하늘상태)
@@ -132,7 +132,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 
 * Method: `POST`
 
-* Request parameters:
+* Request Body:
     * `value`:
         * `code`: Long
         * `id`: int // 옷 고유번호(figma 참조)
