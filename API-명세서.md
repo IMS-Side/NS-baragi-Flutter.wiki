@@ -94,7 +94,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
 * Response: `None`
 
 
-### 5. 체감날씨 비율 조회_1
+### 5. 체감날씨 조회
 
 * 요약: 특정 지역의 사람들이 현재 체감하는 날씨정보를 가져옵니다.
 
@@ -116,7 +116,7 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `value2`: int
     * `value3`: int
     * `value4`: int
-    * `total`: int // 총합, 추가예정
+    * `total`: int // 총합
 
 
 
@@ -156,6 +156,6 @@ Endpoint 항목이 작성된 API는 테스트까지 완료된 상태입니다.
     * `cold_count`: int
     * `normal_count`: int
     * `hot_count`: int
-    * `total`: int // 총합, 추가예정
+    * `total`: int // 총합
 
 
