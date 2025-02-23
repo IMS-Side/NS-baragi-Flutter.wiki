@@ -181,7 +181,7 @@
 
 * 요약: 카테고리(외투, 상의, 하의) 별로 득표수가 가장 높은 상위 2개의 옷 정보를 제공합니다.
 
-* Endpoint: `/cloth/count/toptwo/{code}
+* Endpoint: `/cloth/count/toptwo/{code}`
 
 * Method: `GET`
 
@@ -192,7 +192,7 @@
     * `category` : List<ClothDTO>
         * `id` : int // DB PK입니다 무시해주세요
         * `code` : Long
-        * `serialNumber : int // 옷 고유번호
+        * `serialNumber` : int // 옷 고유번호
         * `name`: String // 옷 이름
         * `category`: String // 카테고리
         * `cold_count`: int
