@@ -169,7 +169,7 @@
     * `code` : Long
     * `surveylist`:
         * `serial_number`: int // 옷 고유번호(위에 서술)
-        * `value`: int // [1, 2, 3]
+        * `value`: int // [1(추움), 2(좋음), 3(더움)]
 
 * Response: `None`
 
